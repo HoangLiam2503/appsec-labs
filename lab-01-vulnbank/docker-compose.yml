@@ -1,7 +1,0 @@
-services:
-  vulnbank:
-    build: ./app
-    container_name: vulnbank
-    ports:
-      - "5000:5000"     # http://localhost:5000
-    # Bound to localhost only — do not expose this to a real network.

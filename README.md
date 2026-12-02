@@ -22,7 +22,7 @@ Each lab folder has its own `README.md` (setup + "try it yourself") and
 
 | Report | Focus | Techniques covered | Tools |
 |--------|-------|--------------------|-------|
-| [blue-01](blue-01-phishing-analysis/) | Phishing email analysis (2 real samples) | Header forensics, relay abuse, Cyrillic homoglyphs, trusted-platform hosting | MXToolbox, AbuseIPDB, urlscan.io, VirusTotal, Python |
+| [Email-phishing-lab](Email-phishing-lab/) | Phishing email analysis (2 real samples) | Header forensics, relay abuse, Cyrillic homoglyphs, trusted-platform hosting | MXToolbox, AbuseIPDB, urlscan.io, VirusTotal, Python (`decode_eml.py`) |
 
 ## How I work each lab
 1. **Build** a realistic vulnerable feature.
